@@ -14,7 +14,7 @@ A practical guide as simple as finger-counting:
 Sounds simple?
 
 Good, security is like an onion, the more layers it has, the harsher winter can come. <br />
-The **Personal hand** includes securing the [[Computer]], [[Phone]], [[Network]] and [[Internet of Things]] security basics.
+The **Personal hand** includes securing the [[Computer]], [[Phone]], [[Network]], [[Internet of Things]] and the [[Internet]] security basics.
 
 If you have the skills, you can move forward...
 
