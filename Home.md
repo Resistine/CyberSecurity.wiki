@@ -25,8 +25,7 @@ If you have the skills, you can move forward...
 9. triage and respond to incidents (priority, block, restart, reinstall, …)
 10. recover and prevent (educate and control)
 
-![The NIST Cybersecurity Framework](https://www.nist.gov/sites/default/files/styles/220_x_220_limit/public/images/2019/10/18/framework_functions_wheel.png)
-
+![The NIST Cybersecurity Framework](https://www.nist.gov/sites/default/files/styles/220_x_220_limit/public/images/2019/10/18/framework_functions_wheel.png) <br />
 Sounds familiar? In fact, it is simplified NIST Cybersecurity Framework.
 
 The **Organization hand** includes the Cyber-[[Security]] in general, introduction to the [[Frameworks]] and enterprise-level securing the [[Hardware]], [[Software]], [[Services]] but also [[Human]] and othe organizations [[Chain]].
@@ -35,24 +34,11 @@ If this is all easy for you, there are [[two more feet]] for high-risk individua
 Also, you can continue with [Official (ISC)² Certified in Cybersecurity (CC)](https://www.isc2.org/CC) Self-Paced Training of the references...
 
 ### References
-[1] [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
-[2] [ISO/IEC 27000:2018](https://www.iso.org/standard/73906.html) Information technology — Security techniques — Information security management systems, https://www.iso.org/standard/73906.html
-[3] [ENISA Threat Landscape 2022](https://www.enisa.europa.eu/topics/cyber-threats/)
+[1] [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) <br />
+[2] [ISO/IEC 27000:2018](https://www.iso.org/standard/73906.html) Information technology — Security techniques — Information security management systems, https://www.iso.org/standard/73906.html <br />
+[3] [ENISA Threat Landscape 2022](https://www.enisa.europa.eu/topics/cyber-threats/) <br />
 [4] [MITRE ATT&CK®](https://attack.mitre.org/) - a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations.
 
-### License
-   Copyright 2003 Resistine
+Copyright [**®esistine**.com](https://www.resistine.com) - The cyber-liquid of resistance
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
-
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
-
-[www.resistine.com](https://www.resistine.com)
+Licensed under the Apache License, Version 2.0 (the "[[License]]").
