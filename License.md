@@ -1,5 +1,3 @@
-# License
-
 The prefered License of [®esistine](https://www.resistine.com) is the the Apache License, Version 2.0. <br />
 Please check the [Legal](https://www.resistine.com/contact/legal) page for details.
     
@@ -20,5 +18,5 @@ Please check the [Legal](https://www.resistine.com/contact/legal) page for detai
 ## Apache License 2.0
 A permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 
-For more details and the full text of the License related to this project, please check
+For more details and the full text of the License related to this project, please check <br />
 [[https://github.com/Resistine/Cyber-Security/blob/main/LICENSE]]
