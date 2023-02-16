@@ -35,10 +35,9 @@ Also, you can continue with [Official (ISC)² Certified in Cybersecurity (CC)](h
 
 ### References
 [1] [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) <br />
-[2] [ISO/IEC 27000:2018](https://www.iso.org/standard/73906.html) Information technology — Security techniques — Information security management systems, https://www.iso.org/standard/73906.html <br />
+[2] [ISO/IEC 27000:2018](https://www.iso.org/standard/73906.html) Information technology — Security techniques — Information security management systems <br />
 [3] [ENISA Threat Landscape 2022](https://www.enisa.europa.eu/topics/cyber-threats/) <br />
 [4] [MITRE ATT&CK®](https://attack.mitre.org/) - a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations.
 
+Licensed under the Apache License, Version 2.0 (the "[[License]]") <br />
 Copyright [**®esistine**.com](https://www.resistine.com) - The cyber-liquid of resistance
-
-Licensed under the Apache License, Version 2.0 (the "[[License]]").
