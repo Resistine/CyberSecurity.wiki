@@ -1,6 +1,6 @@
 # Cyber-Security Finger-Counting
 
-**[®esistine](https://www.resistine.com)**'s Open-Source Cyber-Security Guide
+[**®**esistine](https://www.resistine.com)'s Open-Source Cyber-Security Guide
 
 A practical guide as simple as finger-counting:
 
