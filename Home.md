@@ -1,8 +1,8 @@
-# Cyber-Security Finger-Counting
+# CyberSecurity Finger Counting
 
-[**®**esistine](https://www.resistine.com)'s Open-Source Cyber-Security Guide
+[Resistine](https://www.resistine.com)'s Open Source CyberSecurity Guide
 
-A practical guide as simple as finger-counting:
+A practical guide as simple as finger counting:
 
 ### 1st hand: [[Personal]]
 1. strong password (stories) ... are not enough (second factor online) and
@@ -21,7 +21,7 @@ If you have the skills, you can move forward...
 ### 2nd hand: [[Organizational]]
 6. identify and assess risk (people, devices, network segments)
 7. segment and protect (information, access, devices)
-8. monitor and detect (detect, automate, SOC)
+8. monitor and detect (establish security operation center and automate)
 9. triage and respond to incidents (priority, block, restart, reinstall, …)
 10. recover and prevent (educate and control)
 
